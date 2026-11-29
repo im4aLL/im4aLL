@@ -1,46 +1,26 @@
 Full-stack dev in Calgary, Alberta. 19 years building for the web: PHP libraries in the 2000s, Angular and TypeScript now, agentic workflows most recently.
 
-<table>
-<tr>
-<td><pre>
-                  -`
-                  .o+`
-                `ooo/
-                `+oooo:
-              `+oooooo:
-              -+oooooo+:
-            `/:-:++oooo+:
-            `/++++/++++++:
-          `/++++++++++++++:
-          `/+++ooooooooooooo/`
-        ./ooosssso++osssssso+`
-        .oossssso-````/ossssss+`
-      -osssssso.      :ssssssso.
-      :osssssss/        osssso+++.
-    /ossssssss/        +ssssooo/-
-  `/ossssso+/:-        -:/+osssso+-
+<pre>
+                   -`                   hadi@arch
+                  .o+`                  ---------
+                 `ooo/                  OS       Arch Linux, btw
+                `+oooo:                 DE       Omarchy
+               `+oooooo:                Kernel   full-stack
+               -+oooooo+:               Uptime   19 years
+             `/:-:++oooo+:              Shell    zsh
+            `/++++/++++++:              Editor   Zed, LazyVIM, Fresh
+           `/++++++++++++++:            Packages PHP, Angular, NestJS, Laravel, Rust
+          `/+++ooooooooooooo/`          Design   Figma
+         ./ooosssso++osssssso+`         AI       Pi, Claude, Codex, Ollama
+        .oossssso-````/ossssss+`        Terminal Rex + tmux
+       -osssssso.      :ssssssso.       Theme    Catppuccin Mocha
+      :osssssss/        osssso+++.      Locale   Calgary, Canada
+     /ossssssss/        +ssssooo/-      Contact  me@habibhadi.com
+   `/ossssso+/:-        -:/+osssso+-
   `+sso+:-`                 `.-/+oso:
-`++:.                           `-/+/
+ `++:.                           `-/+
 .`                                 `/
-</pre></td>
-<td><pre>
-hadi@arch
----------
-OS       Arch Linux, btw
-DE       Omarchy
-Kernel   full-stack
-Uptime   19 years
-Shell    zsh
-Editor   Zed, LazyVIM
-Packages Angular, NestJS, Laravel, Rust
-Design   Figma
-AI       Pi, Claude, Codex, Ollama
-Terminal Rex + tmux
-Locale   Calgary, Canada
-Contact  me@habibhadi.com
-</pre></td>
-</tr>
-</table>
+</pre>
 
 ## Now
 
