@@ -1,23 +1,57 @@
-### Yo! 👋
-🐸  I'm Hadi, a full-stack developer from Calgary, Alberta, Canada. 💪  15+ years of experience in Web Design & Development.
+Full-stack dev in Calgary, Alberta. 19 years building for the web: PHP libraries in the 2000s, Angular and TypeScript now, agentic workflows most recently.
 
-[![Linkedin Badge](https://img.shields.io/badge/-habibhadi-blue?style=flat&logo=Linkedin&logoColor=white&link=http://bd.linkedin.com/in/habibhadi)](http://bd.linkedin.com/in/habibhadi)
-[![facebook Badge](https://img.shields.io/badge/-habib.hadi-3b5998?style=flat&labelColor=3b5998&logo=facebook&logoColor=white&link=https://facebook.com/habib.hadi)](https://facebook.com/habib.hadi)
-[![Twitter Badge](https://img.shields.io/badge/-@habibhadi-1ca0f1?style=flat&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/habibhadi)](https://twitter.com/habibhadi)
-[![Instagram Badge](https://img.shields.io/badge/-@habibhadi-purple?style=flat&logo=instagram&logoColor=white&link=https://instagram.com/habibhadi/)](https://instagram.com/habibhadi)
-[![StackOverflow Badge](https://img.shields.io/badge/-hadi-f48024?style=flat&logo=stackoverflow&logoColor=white&link=http://stackoverflow.com/users/389258/hadi)](http://stackoverflow.com/users/389258/hadi)
-[![Email Badge](https://img.shields.io/badge/-me@habibhadi.com-c14438?style=flat&logo=email&logoColor=white&link=mailto:me@habibhadi.com)](mailto:me@habibhadi.com)
-[![Website Badge](https://img.shields.io/badge/-habibhadi.com-264653?style=flat&logo=Google-Chrome&logoColor=white&link=http://habibhadi.com)](http://habibhadi.com)
+<table>
+<tr>
+<td><pre>
+                  -`
+                  .o+`
+                `ooo/
+                `+oooo:
+              `+oooooo:
+              -+oooooo+:
+            `/:-:++oooo+:
+            `/++++/++++++:
+          `/++++++++++++++:
+          `/+++ooooooooooooo/`
+        ./ooosssso++osssssso+`
+        .oossssso-````/ossssss+`
+      -osssssso.      :ssssssso.
+      :osssssss/        osssso+++.
+    /ossssssss/        +ssssooo/-
+  `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+`++:.                           `-/+/
+.`                                 `/
+</pre></td>
+<td><pre>
+hadi@arch
+---------
+OS       Arch Linux, btw
+DE       Omarchy
+Kernel   full-stack
+Uptime   19 years
+Shell    zsh
+Editor   Zed, LazyVIM
+Packages Angular, NestJS, Laravel, Rust
+Design   Figma
+AI       Pi, Claude, Codex, Ollama
+Terminal Rex + tmux
+Locale   Calgary, Canada
+Contact  me@habibhadi.com
+</pre></td>
+</tr>
+</table>
 
-#### Tech stack 🙈
+## Now
 
-![](https://img.shields.io/badge/-Node.js-blue?logo=node.js&logoColor=white)
-![](https://img.shields.io/badge/-php-8892be?style=flat&logo=php&logoColor=white)
-![](https://img.shields.io/badge/-html5-e34f26?style=flat&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/-sass-bf4080?style=flat&logo=sass&logoColor=white)
-![](https://img.shields.io/badge/-javascript-f7df1e?style=flat&logo=javascript&logoColor=white)
+- [`BitsyJS`](https://github.com/im4aLL/bitsy-js) - Add interactivity to the HTML you render
+- [`personal-agent`](https://github.com/im4aLL/personal-agent) - local-first AI chat desktop app with custom instructions, skills and agents
+- [`gitminal`](https://github.com/im4aLL/gitminal) - keyboard-first git client for the terminal
+- [`roolith-css`](https://github.com/im4aLL/roolith-css) - CSS framework
+- [`roolith-framework`](https://github.com/im4aLL/roolith-framework) - PHP framework
 
-#### Things I do outside of work
-I watch 📺 &nbsp;shows on Netflix, 🎮 &nbsp;multiplayer online game (PUBG), play around with 🎸 and eat steak! 🥩 
+## Elsewhere
 
-Visit [habibhadi.com](http://habibhadi.com) for more information 👍 
+[habibhadi.com](https://habibhadi.com) - the full story, as a terminal
+
+[me@habibhadi.com](mailto:me@habibhadi.com) - fastest way to reach me
