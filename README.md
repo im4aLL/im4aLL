@@ -24,6 +24,7 @@ Full-stack dev in Calgary, Alberta. 19 years building for the web: PHP libraries
 
 ## Now
 
+- [`Melodica`](https://github.com/im4aLL/melodica) - Offline Android player for local folders, direct audio URLs, and Android Auto.
 - [`BitsyJS`](https://github.com/im4aLL/bitsy-js) - Add interactivity to the HTML you render
 - [`personal-agent`](https://github.com/im4aLL/personal-agent) - local-first AI chat desktop app with custom instructions, skills and agents
 - [`gitminal`](https://github.com/im4aLL/gitminal) - keyboard-first git client for the terminal
