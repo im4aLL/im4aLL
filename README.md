@@ -9,9 +9,9 @@ Full-stack dev in Calgary, Alberta. 19 years building for the web: PHP libraries
                -+oooooo+:               Uptime   19 years
              `/:-:++oooo+:              Shell    zsh
             `/++++/++++++:              Editor   Zed, LazyVIM, Fresh
-           `/++++++++++++++:            Packages PHP, Angular, NestJS, Laravel, Rust
+           `/++++++++++++++:            Packages PHP, Angular, AdonisJS, NestJS, Laravel, Rust
           `/+++ooooooooooooo/`          Design   Figma
-         ./ooosssso++osssssso+`         AI       Pi, Claude, Codex, Ollama
+         ./ooosssso++osssssso+`         AI       Pi
         .oossssso-````/ossssss+`        Terminal Rex + tmux
        -osssssso.      :ssssssso.       Theme    Catppuccin Mocha
       :osssssss/        osssso+++.      Locale   Calgary, Canada
